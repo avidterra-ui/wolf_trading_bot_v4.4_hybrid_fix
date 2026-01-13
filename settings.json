@@ -1,0 +1,17 @@
+{
+  "leverage": 5,
+  "marginMode": "CROSS",
+  "tpPercent": 10,
+  "slPercent": 2,
+  "triggerOffset": 0.0002,
+  "limitOffset": 0.0005,
+  "position_size_usdt": 1.0,
+  "max_trades_per_day": 5,
+  "price_tolerance_percent": 0.03,
+  "dry_run": true,
+  "allow_opposite_direction_same_day": false,
+  "max_same_direction_trades_per_day": 1,
+  "enable_vip_signals": true,
+  "enable_free_signals": true,
+  "free_tp_sl_mode": "from_signal"
+}

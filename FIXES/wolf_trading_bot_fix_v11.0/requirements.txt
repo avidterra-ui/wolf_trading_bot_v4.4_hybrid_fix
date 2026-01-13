@@ -1,0 +1,27 @@
+# Wolf Trading Bot v11.0 - Requirements
+# Lightweight terminal GUI - NO heavy dependencies
+
+# Telegram API client
+telethon>=1.28.5
+
+# HTTP client for BingX API
+httpx>=0.24.0
+
+# WebSocket support (for hybrid fill detection)
+websockets>=12.0
+
+# Configuration and environment
+# Note: pyyaml is optional - v11.0 uses .env ONLY for authentication
+python-dotenv>=1.0.0
+
+# Async utilities
+aiohttp>=3.8.0
+
+# Image processing (for VIP signal OCR)
+pillow>=10.0.0
+
+# Optional: OCR for VIP signal direction detection
+# pytesseract>=0.3.10  # Requires Tesseract installation
+
+# NOTE: rich library REMOVED in v11.0
+# GUI is now pure terminal (ANSI escape codes) for old/low-spec hardware
